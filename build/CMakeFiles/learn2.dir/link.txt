@@ -1,0 +1,1 @@
+/usr/bin/clang++-19 -g CMakeFiles/learn2.dir/src/main.cpp.o CMakeFiles/learn2.dir/src/VulkanRenderer.cpp.o -o learn2  -Wl,-rpath,/home/htrq/vulkanSDK/1.4.313.0/x86_64/lib /home/htrq/vulkanSDK/1.4.313.0/x86_64/lib/libvulkan.so /usr/lib/x86_64-linux-gnu/libglfw.so.3.3 

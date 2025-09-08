@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/htrq/vulkan/learn2/build",
+  "command": "/usr/bin/clang++-19 -I\"/home/htrq/vulkan/learn2/include/*\" -I/home/htrq/GLM/glm-master -isystem /home/htrq/vulkanSDK/1.4.313.0/x86_64/include -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/learn2.dir/src/main.cpp.o -c /home/htrq/vulkan/learn2/src/main.cpp",
+  "file": "/home/htrq/vulkan/learn2/src/main.cpp"
+},
+{
+  "directory": "/home/htrq/vulkan/learn2/build",
+  "command": "/usr/bin/clang++-19 -I\"/home/htrq/vulkan/learn2/include/*\" -I/home/htrq/GLM/glm-master -isystem /home/htrq/vulkanSDK/1.4.313.0/x86_64/include -g -Wall -Wextra -std=gnu++17 -o CMakeFiles/learn2.dir/src/VulkanRenderer.cpp.o -c /home/htrq/vulkan/learn2/src/VulkanRenderer.cpp",
+  "file": "/home/htrq/vulkan/learn2/src/VulkanRenderer.cpp"
+}
+]

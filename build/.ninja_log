@@ -1,0 +1,4 @@
+# ninja log v5
+1	1542	1756874879518466262	CMakeFiles/learn2.dir/src/main.cpp.o	70890a8a79f72a10
+1	2192	1756878300773525520	CMakeFiles/learn2.dir/src/VulkanRenderer.cpp.o	baf43fe5d492fddb
+2192	2422	1756878301009522179	learn2	66ba31c4b621b019
